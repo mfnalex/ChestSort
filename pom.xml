@@ -82,10 +82,6 @@
                             <shadedPattern>de.jeff_media.chestsort.bstats</shadedPattern>
                         </relocation>
 
-                        <relocation>
-                            <pattern>io.papermc.lib</pattern>
-                            <shadedPattern>de.jeff_media.chestsort.paperlib</shadedPattern>
-                        </relocation>
 
                         <relocation>
                             <pattern>com.jeff_media.morepersistentdatatypes</pattern>
@@ -158,7 +154,7 @@
 
         <repository>
             <id>papermc</id>
-            <url>https://papermc.io/repo/repository/maven-public/</url>
+            <url>https://repo.papermc.io/repository/maven-public/</url>
         </repository>
 
         <repository>
@@ -233,7 +229,7 @@
         <dependency>
             <groupId>com.jeff-media.jefflib</groupId>
             <artifactId>jefflib</artifactId>
-            <version>14.2.3</version>
+            <version>14.2.0</version>
             <scope>compile</scope>
         </dependency>
 
@@ -285,12 +281,6 @@
             <scope>provided</scope>
         </dependency>
 
-        <dependency>
-            <groupId>io.papermc</groupId>
-            <artifactId>paperlib</artifactId>
-            <version>1.0.8</version>
-            <scope>compile</scope>
-        </dependency>
 
         <dependency>
             <groupId>com.github.DeadSilenceIV</groupId>
